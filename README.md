@@ -28,6 +28,10 @@ M.S. in Cybersecurity — Auburn University at Montgomery.
 
 ## Featured cybersecurity projects
 
+### [SOC Analyst Portfolio — Six Defensive Labs](soc-portfolio/README.md)
+
+Progress: six offline project starters with synthetic data, KQL and SPL detection queries, Python IOC enrichment, phishing investigation, AWS CloudTrail monitoring, and a GarudSec defensive tabletop. See the [validation record](soc-portfolio/VALIDATION.md) for reproducible tests and limitations. Native SIEM and live cloud validation are pending.
+
 ### [Raspberry Pi OS Security Lab](https://github.com/ByreddyNikhil/raspi-os-security-lab-linux)
 
 Hands-on Linux security lab for host-based intrusion detection, USB event monitoring, and memory forensics.
