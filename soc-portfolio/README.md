@@ -1,5 +1,7 @@
 # SOC Analyst Portfolio
 
+> This copy is retained for reference. Active development has moved to the [standalone SOC portfolio repository](https://github.com/ByreddyNikhil/soc-portfolio).
+
 Six defensive cybersecurity projects with reproducible synthetic data. No employer data, live credentials, real targets or external lookups are used.
 
 | Project | Status | Evidence |
